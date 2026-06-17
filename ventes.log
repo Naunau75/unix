@@ -1,0 +1,6 @@
+2024-05-10, INFO, Achat de Mac, Prix: 1200, Client: Alice
+2024-05-10, ERROR, Paiement refusé, Client: Bob
+2024-05-11, INFO, Achat de Souris, Prix: 45, Client: Charlie
+2024-05-11, INFO, Achat de Clavier, Prix: 150, Client: Alice
+2024-05-12, ERROR, Rupture de stock, Produit: Ecran
+2024-05-12, INFO, Achat de Mac, Prix: 1200, Client: David

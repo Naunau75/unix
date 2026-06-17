@@ -1,0 +1,5 @@
+[10:15:32] IP: 192.168.1.10 - GET /index.html - 200 OK
+[10:16:05] IP: 10.0.0.5 - POST /login.php - 403 FORBIDDEN
+[10:16:50] IP: 192.168.1.15 - GET /image.png - 200 OK
+[10:17:12] IP: 10.0.0.5 - POST /login.php - 403 FORBIDDEN
+[10:18:01] IP: 172.16.0.8 - GET /style.css - 200 OK
